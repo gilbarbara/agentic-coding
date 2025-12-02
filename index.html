@@ -1,0 +1,921 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Agent Guide: From Magic Box to Partner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div class="flex min-h-screen">
+      <!-- Sidebar -->
+      <aside class="w-64 p-6 fixed h-full overflow-y-auto border-r border-cream/50">
+        <h3 class="text-lg font-bold mb-8">Agentic Coding Guide</h3>
+        <nav>
+          <ul class="space-y-3">
+            <li>
+              <a href="#big-idea" class="block transition-colors"
+                >The Big Idea</a
+              >
+            </li>
+            <li>
+              <a href="#vibe-coding" class="block transition-colors"
+                >Vibe Coding vs Context Engineering</a
+              >
+            </li>
+            <li>
+              <a href="#stop-rule" class="block transition-colors"
+                >The STOP Rule</a
+              >
+            </li>
+            <li>
+              <a href="#examples" class="block transition-colors"
+                >Good vs Bad Examples</a
+              >
+            </li>
+            <li>
+              <a href="#verification" class="block transition-colors"
+                >The Verification Habit</a
+              >
+            </li>
+            <li>
+              <a href="#non-native" class="block transition-colors"
+                >For Non-Native Speakers</a
+              >
+            </li>
+            <li>
+              <a href="#reference" class="block transition-colors"
+                >Quick Reference</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="ml-64 flex-1 p-8 max-w-5xl">
+        <header class="mb-12">
+          <h1 class="text-4xl font-bold mb-2">AI Agent Guide</h1>
+          <p class="text-xl">
+            From Magic Box to Partner — A simple guide for working with AI coding assistants.
+          </p>
+        </header>
+
+        <!-- Section 1: The Big Idea -->
+        <section id="big-idea" class="mb-16 scroll-mt-8">
+          <h2 class="text-3xl font-bold mb-6 pb-2 border-b">The Big Idea</h2>
+
+          <div class="mb-8">
+            <img
+              src="/big-idea.png"
+              alt="The Big Idea - AI Agent as team member"
+              class="rounded-lg shadow-lg max-w-full h-auto"
+            />
+          </div>
+
+          <h3 class="text-2xl font-semibold mb-4">
+            Your AI Agent is a New Team Member, Not a Search Engine
+          </h3>
+
+          <p class="mb-4">Think about the difference:</p>
+
+          <table class="w-full mb-6 border-collapse border">
+            <thead>
+              <tr class="">
+                <th class="border px-4 py-2 text-left">Search Engine</th>
+                <th class="border px-4 py-2 text-left">AI Agent</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border px-4 py-2">You ask a question</td>
+                <td class="border px-4 py-2">You have a conversation</td>
+              </tr>
+              <tr>
+                <td class="border px-4 py-2">It finds existing answers</td>
+                <td class="border px-4 py-2">It creates new solutions</td>
+              </tr>
+              <tr>
+                <td class="border px-4 py-2">No context needed</td>
+                <td class="border px-4 py-2">Context = quality</td>
+              </tr>
+              <tr>
+                <td class="border px-4 py-2">Output is final</td>
+                <td class="border px-4 py-2">Output needs your review</td>
+              </tr>
+              <tr>
+                <td class="border px-4 py-2">Fast lookup</td>
+                <td class="border px-4 py-2">Partnership work</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="callout-info border-l-4 p-4 mb-6">
+            <p class="font-semibold">The key insight:</p>
+            <p>A search engine finds things that already exist.</p>
+            <p>An AI agent creates things that don't exist yet.</p>
+            <p class="mt-2">When you create something new, you need to explain what you want.</p>
+          </div>
+
+          <h3 class="text-2xl font-semibold mb-4 mt-8">The New Team Member Metaphor</h3>
+
+          <p class="mb-4">Imagine a skilled developer joins your team today.</p>
+          <p class="mb-4">They are smart. They learn fast. They can write code.</p>
+          <p class="mb-4">But they don't know:</p>
+
+          <ul class="list-disc list-inside space-y-1 mb-6 ml-4">
+            <li>Your codebase</li>
+            <li>Your coding patterns</li>
+            <li>Your business rules</li>
+            <li>What you tried before</li>
+            <li>Why things are built a certain way</li>
+          </ul>
+
+          <p class="mb-4 font-semibold">Would you say to them: "Fix the login bug"?</p>
+
+          <p class="mb-4">No. You would explain:</p>
+          <ul class="list-disc list-inside space-y-1 mb-6 ml-4">
+            <li>Where the bug is</li>
+            <li>What the expected behavior is</li>
+            <li>What you have already tried</li>
+            <li>What files are involved</li>
+          </ul>
+
+          <p class="mb-6">
+            <strong>Your AI agent is the same.</strong> It is skilled, but it needs context from you.
+          </p>
+
+          <h3 class="text-2xl font-semibold mb-4 mt-8">The Golden Rule</h3>
+
+          <div class="callout-neutral border-2 p-6 text-center font-mono text-lg rounded-lg mb-6">
+            Bad Input = Bad Output = Wasted Time
+          </div>
+
+          <p>The quality of what you get depends on the quality of what you give.</p>
+        </section>
+
+        <!-- Section 2: Vibe Coding vs Context Engineering -->
+        <section id="vibe-coding" class="mb-16 scroll-mt-8">
+          <h2 class="text-3xl font-bold mb-6 pb-2 border-b">
+            Vibe Coding vs Context Engineering
+          </h2>
+
+          <div class="mb-8">
+            <img
+              src="/vibe-coding-vs-context-engineering.png"
+              alt="Vibe Coding vs Context Engineering comparison"
+              class="rounded-lg shadow-lg max-w-full h-auto"
+            />
+          </div>
+
+          <p class="mb-6">There are two ways to work with an AI agent.</p>
+
+          <h3 class="text-2xl font-semibold mb-4">Vibe Coding (The Problem)</h3>
+
+          <p class="mb-4"><strong>Definition:</strong> Ask fast, hope for magic.</p>
+
+          <p class="mb-2">This is what it looks like:</p>
+          <pre
+            class="p-4 rounded-lg font-mono text-sm overflow-x-auto mb-6"
+          ><code>You:  "Fix this test"
+AI:   [writes code]
+You:  [code doesn't work]
+You:  "That's wrong, try again"
+AI:   [writes different code]
+You:  [still doesn't work]
+...
+[4 hours later, still debugging]</code></pre>
+
+          <p class="mb-2"><strong>Common vibe coding prompts:</strong></p>
+          <ul class="list-disc list-inside space-y-1 mb-6 ml-4">
+            <li>"Fix this"</li>
+            <li>"Make it work"</li>
+            <li>"Why is this broken?"</li>
+            <li>"Write a test"</li>
+            <li>"Refactor this"</li>
+          </ul>
+
+          <p class="mb-2"><strong>Why it fails:</strong></p>
+          <ul class="list-disc list-inside space-y-1 mb-6 ml-4">
+            <li>AI doesn't know your codebase</li>
+            <li>AI doesn't know what "working" means to you</li>
+            <li>AI guesses, and guesses are often wrong</li>
+            <li>You spend hours fixing AI mistakes</li>
+          </ul>
+
+          <h3 class="text-2xl font-semibold mb-4 mt-8">Context Engineering (The Solution)</h3>
+
+          <p class="mb-4"><strong>Definition:</strong> Teach the AI before you ask.</p>
+
+          <p class="mb-2">This is what it looks like:</p>
+          <pre
+            class="p-4 rounded-lg font-mono text-sm overflow-x-auto mb-6"
+          ><code>You:  "This test fails because the mock doesn't return
+       the right format. The function expects {id, name}
+       but the mock returns {userId, userName}.
+       The test is in tests/user.test.js line 45.
+       Fix the mock to match the expected format."
+
+AI:   [writes correct code]
+You:  [review for 20 minutes, works]</code></pre>
+
+          <p class="mb-4"><strong>The difference:</strong></p>
+
+          <table class="w-full mb-6 border-collapse border">
+            <thead>
+              <tr class="">
+                <th class="border px-4 py-2 text-left">Vibe Coding</th>
+                <th class="border px-4 py-2 text-left">Context Engineering</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border px-4 py-2">5 min to write prompt</td>
+                <td class="border px-4 py-2">15 min to write prompt</td>
+              </tr>
+              <tr>
+                <td class="border px-4 py-2">??? hours to fix mistakes</td>
+                <td class="border px-4 py-2">30 min to review</td>
+              </tr>
+              <tr>
+                <td class="border px-4 py-2">Frustration</td>
+                <td class="border px-4 py-2">Control</td>
+              </tr>
+              <tr>
+                <td class="border px-4 py-2">AI decides</td>
+                <td class="border px-4 py-2">You decide</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h3 class="text-2xl font-semibold mb-4 mt-8">Visual: Time Comparison</h3>
+
+          <pre
+            class="p-4 rounded-lg font-mono text-sm overflow-x-auto mb-6"
+          ><code>VIBE CODING:
+[Prompt 5min]──>[AI writes]──>[Broken]──>[Debug 2hr]──>[Ask again]──>[Broken]──>[Debug 2hr]──>[???]
+
+CONTEXT ENGINEERING:
+[Think 10min]──>[Prompt 15min]──>[AI writes]──>[Review 30min]──>[Done]</code></pre>
+
+          <p class="mb-6">
+            <strong>Context engineering takes more time upfront.</strong><br />
+            <strong>It saves much more time overall.</strong>
+          </p>
+
+          <h3 class="text-2xl font-semibold mb-4 mt-8">Why This Matters</h3>
+
+          <div class="grid grid-cols-2 gap-6">
+            <div>
+              <p class="font-semibold mb-2 text-red-400">When you vibe code:</p>
+              <ul class="list-disc list-inside space-y-1 ml-4">
+                <li>You don't understand what the AI wrote</li>
+                <li>You can't debug it when it breaks</li>
+                <li>You create technical debt</li>
+                <li>Bugs will find you later</li>
+              </ul>
+            </div>
+            <div>
+              <p class="font-semibold mb-2 text-green-400">When you use context engineering:</p>
+              <ul class="list-disc list-inside space-y-1 ml-4">
+                <li>You control the solution</li>
+                <li>You understand the code</li>
+                <li>You can maintain it</li>
+                <li>You learn while working</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 3: The STOP Rule -->
+        <section id="stop-rule" class="mb-16 scroll-mt-8">
+          <h2 class="text-3xl font-bold mb-6 pb-2 border-b">The STOP Rule</h2>
+
+          <div class="mb-8">
+            <img
+              src="/stop.png"
+              alt="The STOP Rule"
+              class="rounded-lg shadow-lg max-w-full h-auto"
+            />
+          </div>
+
+          <p class="mb-6">Before you ask the AI anything, STOP.</p>
+
+          <h3 class="text-2xl font-semibold mb-4">S - State the Goal</h3>
+
+          <p class="mb-4"><strong>What do you want?</strong></p>
+
+          <p class="mb-4">
+            Be specific. Not "fix the bug" but "make the login work with email addresses that have a
+            + symbol."
+          </p>
+
+          <table class="w-full mb-8 border-collapse border">
+            <thead>
+              <tr class="">
+                <th class="border px-4 py-2 text-left"><span class="text-red-400">Bad</span></th>
+                <th class="border px-4 py-2 text-left"><span class="text-green-400">Good</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border px-4 py-2">"Fix the bug"</td>
+                <td class="border px-4 py-2">
+                  "Make email validation accept + symbols"
+                </td>
+              </tr>
+              <tr>
+                <td class="border px-4 py-2">"Make it faster"</td>
+                <td class="border px-4 py-2">
+                  "Reduce API response time from 2s to under 500ms"
+                </td>
+              </tr>
+              <tr>
+                <td class="border px-4 py-2">"Write a test"</td>
+                <td class="border px-4 py-2">
+                  "Write a test that checks discount calculation for orders over $100"
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h3 class="text-2xl font-semibold mb-4">T - Tell the Context</h3>
+
+          <p class="mb-4"><strong>What does the AI need to know?</strong></p>
+
+          <ul class="list-disc list-inside space-y-1 mb-4 ml-4">
+            <li>What files are involved?</li>
+            <li>What is the current behavior?</li>
+            <li>What is the expected behavior?</li>
+            <li>What error messages do you see?</li>
+            <li>What have you tried already?</li>
+          </ul>
+
+          <p class="mb-2">Example:</p>
+          <pre
+            class="p-4 rounded-lg font-mono text-sm overflow-x-auto mb-8"
+          ><code>The login function is in src/auth/login.js.
+Currently it rejects emails like "user+tag@gmail.com".
+The error is "Invalid email format" on line 23.
+The regex pattern is: /^[a-zA-Z0-9]+@[a-zA-Z0-9]+\.[a-zA-Z]+$/</code></pre>
+
+          <h3 class="text-2xl font-semibold mb-4">O - Outline Constraints</h3>
+
+          <p class="mb-4"><strong>What are the rules?</strong></p>
+
+          <ul class="list-disc list-inside space-y-1 mb-4 ml-4">
+            <li>What patterns should the AI follow?</li>
+            <li>What should it NOT change?</li>
+            <li>What libraries or tools should it use?</li>
+            <li>What is the code style?</li>
+          </ul>
+
+          <p class="mb-2">Example:</p>
+          <pre
+            class="p-4 rounded-lg font-mono text-sm overflow-x-auto mb-8"
+          ><code>- Keep the existing validation structure
+- Don't change other email checks
+- Follow our error handling pattern in src/utils/errors.js
+- Use our existing test utilities in tests/helpers.js</code></pre>
+
+          <h3 class="text-2xl font-semibold mb-4">P - Plan to Verify</h3>
+
+          <p class="mb-4"><strong>How will you check it works?</strong></p>
+
+          <p class="mb-4">Before asking, know how you will test the result.</p>
+
+          <ul class="list-disc list-inside space-y-1 mb-4 ml-4">
+            <li>What tests will you run?</li>
+            <li>What manual checks will you do?</li>
+            <li>How will you know it's correct?</li>
+          </ul>
+
+          <p class="mb-2">Example:</p>
+          <pre
+            class="p-4 rounded-lg font-mono text-sm overflow-x-auto mb-4"
+          ><code>I will verify by:
+1. Running the existing auth tests
+2. Testing manually with "user+tag@gmail.com"
+3. Testing edge cases: "user++tag@gmail.com", "+user@gmail.com"</code></pre>
+        </section>
+
+        <!-- Section 4: Good vs Bad Examples -->
+        <section id="examples" class="mb-16 scroll-mt-8">
+          <h2 class="text-3xl font-bold mb-6 pb-2 border-b">Good vs Bad Examples</h2>
+
+          <div class="mb-8">
+            <img
+              src="/good-and-bad.png"
+              alt="Good vs Bad examples comparison"
+              class="rounded-lg shadow-lg max-w-full h-auto"
+            />
+          </div>
+
+          <p class="mb-6">Learn from real examples.</p>
+
+          <h3 class="text-2xl font-semibold mb-4">Example 1: Fixing a Bug</h3>
+
+          <table class="w-full mb-4 border-collapse border">
+            <thead>
+              <tr class="">
+                <th class="border px-4 py-2 text-left"><span class="text-red-400">Bad</span></th>
+                <th class="border px-4 py-2 text-left"><span class="text-green-400">Good</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border px-4 py-2 align-top">"Fix the login bug"</td>
+                <td class="border px-4 py-2">
+                  "The login fails when email has a + symbol. The error is on line 45 of
+                  src/auth.js. The email regex doesn't allow +. Expected: user+tag@email.com should
+                  work. Keep other validation rules unchanged."
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p class="mb-6 opacity-70">
+            <strong>Why the good version works:</strong> States exact problem (+ symbol), points to
+            exact location (line 45), explains root cause (regex), gives expected behavior, sets
+            constraint (don't break other rules).
+          </p>
+
+          <h3 class="text-2xl font-semibold mb-4">Example 2: Writing a Test</h3>
+
+          <table class="w-full mb-4 border-collapse">
+            <thead>
+              <tr>
+                <th class="border px-4 py-2 text-left"><span class="text-red-400">Bad</span></th>
+                <th class="border px-4 py-2 text-left"><span class="text-green-400">Good</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border px-4 py-2 align-top">
+                  "Write a test for this function"
+                </td>
+                <td class="border px-4 py-2">
+                  "Write a test for calculateDiscount() in src/pricing.js. Test cases: (1) return 0
+                  for amounts under $10, (2) return 10% for $10-100, (3) return 15% for over $100.
+                  Use our test pattern from tests/pricing/basePrice.test.js."
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p class="mb-6 opacity-70">
+            <strong>Why the good version works:</strong> Names the exact function, lists specific
+            test cases, points to existing patterns.
+          </p>
+
+          <h3 class="text-2xl font-semibold mb-4">Example 3: Code Review</h3>
+
+          <table class="w-full mb-4 border-collapse border">
+            <thead>
+              <tr class="">
+                <th class="border px-4 py-2 text-left"><span class="text-red-400">Bad</span></th>
+                <th class="border px-4 py-2 text-left"><span class="text-green-400">Good</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border px-4 py-2 align-top">"Review this PR"</td>
+                <td class="border px-4 py-2">
+                  "Review this PR for: (1) security issues with user input, (2) performance with
+                  datasets over 1M rows, (3) consistency with our error pattern in
+                  src/utils/errors.js. Focus on the changes in src/api/users.js."
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p class="mb-6 opacity-70">
+            <strong>Why the good version works:</strong> Lists specific concerns, gives performance
+            requirements, points to reference code, focuses the review scope.
+          </p>
+
+          <h3 class="text-2xl font-semibold mb-4">Example 4: Adding a Feature</h3>
+
+          <table class="w-full mb-4 border-collapse border">
+            <thead>
+              <tr class="">
+                <th class="border px-4 py-2 text-left"><span class="text-red-400">Bad</span></th>
+                <th class="border px-4 py-2 text-left"><span class="text-green-400">Good</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border px-4 py-2 align-top">"Add dark mode"</td>
+                <td class="border px-4 py-2">
+                  "Add a dark mode toggle to the settings page. Store the preference in localStorage
+                  with key 'theme'. Apply the theme by adding class 'dark' to document.body. Use CSS
+                  variables from src/styles/colors.css. The toggle should be in
+                  src/components/Settings.jsx after the language selector."
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p class="mb-6 opacity-70">
+            <strong>Why the good version works:</strong> Specifies storage mechanism, explains
+            implementation approach, points to existing style system, gives exact location.
+          </p>
+
+          <h3 class="text-2xl font-semibold mb-4">Example 5: Debugging</h3>
+
+          <table class="w-full mb-4 border-collapse border">
+            <thead>
+              <tr class="">
+                <th class="border px-4 py-2 text-left"><span class="text-red-400">Bad</span></th>
+                <th class="border px-4 py-2 text-left"><span class="text-green-400">Good</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border px-4 py-2 align-top">
+                  "Why doesn't this work?"
+                </td>
+                <td class="border px-4 py-2">
+                  "This function returns undefined instead of the user object. Input: {id: 123}.
+                  Expected: {id: 123, name: 'John', email: 'john@test.com'}. Actual: undefined. The
+                  database query in line 34 runs correctly (I checked the logs). The issue seems to
+                  be in the data mapping on lines 40-45."
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p class="opacity-70">
+            <strong>Why the good version works:</strong> Shows input and expected output, shows
+            actual result, lists what you already checked, points to suspected area.
+          </p>
+        </section>
+
+        <!-- Section 5: The Verification Habit -->
+        <section id="verification" class="mb-16 scroll-mt-8">
+          <h2 class="text-3xl font-bold mb-6 pb-2 border-b">The Verification Habit</h2>
+
+          <div class="mb-8">
+            <img
+              src="/verification.png"
+              alt="The Verification Habit"
+              class="rounded-lg shadow-lg max-w-full h-auto"
+            />
+          </div>
+
+          <h3 class="text-2xl font-semibold mb-4">AI is Confident, Not Correct</h3>
+
+          <p class="mb-4">The AI will always give you an answer.</p>
+          <p class="mb-4">The answer will always sound confident.</p>
+          <p class="mb-4">The answer is not always correct.</p>
+          <p class="mb-6 font-semibold">You must check the work.</p>
+
+          <h3 class="text-2xl font-semibold mb-4">The Verification Checklist</h3>
+
+          <p class="mb-4">After the AI gives you code, ask yourself:</p>
+
+          <div class="callout-neutral border-2 p-4 font-mono rounded-lg mb-6 max-w-md mx-auto">
+            <p class="mb-1">[ ] Does the code compile/run?</p>
+            <p class="mb-1">[ ] Do all tests pass?</p>
+            <p class="mb-1">[ ] Do I understand what it did?</p>
+            <p class="mb-1">[ ] Does it match our patterns?</p>
+            <p>[ ] Could I explain this in code review?</p>
+          </div>
+
+          <p class="mb-8">If any answer is "no", stop and investigate.</p>
+
+          <h3 class="text-2xl font-semibold mb-4">The Understanding Rule</h3>
+
+          <div class="callout-warning border-2 p-6 text-center rounded-lg mb-6 max-w-lg mx-auto">
+            <p class="mb-2">If you cannot explain what the AI wrote,</p>
+            <p class="mb-2">you do not own it.</p>
+            <p class="font-semibold">Bugs will find you later.</p>
+          </div>
+
+          <p class="mb-4 font-semibold">Own every line of code you commit.</p>
+
+          <p class="mb-4">If the AI wrote something you don't understand:</p>
+          <ol class="list-decimal list-inside space-y-1 mb-6 ml-4">
+            <li>Ask the AI to explain it</li>
+            <li>Read documentation</li>
+            <li>Test it in isolation</li>
+            <li>Simplify if needed</li>
+          </ol>
+
+          <p class="mb-8 font-semibold text-red-400">Never commit code you don't understand.</p>
+
+          <h3 class="text-2xl font-semibold mb-4">Red Flags: When to Stop</h3>
+
+          <p class="mb-4">Stop and think if:</p>
+
+          <ul class="list-disc list-inside space-y-1 mb-6 ml-4">
+            <li>You have asked the same question 3+ times</li>
+            <li>The AI's fix creates new problems</li>
+            <li>You are copy-pasting without reading</li>
+            <li>You can't explain what the code does</li>
+            <li>The solution seems too complex</li>
+            <li>Tests are failing and you don't know why</li>
+          </ul>
+
+          <p>
+            When you see red flags, take a break. Think about the problem yourself. Then try again
+            with better context.
+          </p>
+        </section>
+
+        <!-- Section 6: For Non-Native English Speakers -->
+        <section id="non-native" class="mb-16 scroll-mt-8">
+          <h2 class="text-3xl font-bold mb-6 pb-2 border-b">For Non-Native English Speakers</h2>
+
+          <h3 class="text-2xl font-semibold mb-4">Simple English Works Better</h3>
+
+          <p class="mb-4">Good news: AI understands simple English very well.</p>
+          <p class="mb-4">You don't need complex sentences.</p>
+          <p class="mb-4">You don't need perfect grammar.</p>
+          <p class="mb-6">You need clear information.</p>
+
+          <h3 class="text-2xl font-semibold mb-4">Tips for Writing Prompts</h3>
+
+          <p class="mb-4 font-semibold">1. Short sentences are better</p>
+
+          <table class="w-full mb-6 border-collapse border">
+            <thead>
+              <tr class="">
+                <th class="border px-4 py-2 text-left">
+                  <span class="text-red-400">Hard to understand</span>
+                </th>
+                <th class="border px-4 py-2 text-left">
+                  <span class="text-green-400">Easy to understand</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border px-4 py-2">
+                  "The function that is responsible for handling the authentication process is
+                  failing when a user attempts to login with an email that contains special
+                  characters"
+                </td>
+                <td class="border px-4 py-2">
+                  "The login function fails. The problem: email with + symbol. Example:
+                  user+test@gmail.com"
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p class="mb-4 font-semibold">2. Use lists</p>
+
+          <p class="mb-2">Instead of:</p>
+          <blockquote class="border-l-4 pl-4 italic mb-4">
+            "I need you to check the API response and make sure it returns the right format and also
+            verify that error handling works properly"
+          </blockquote>
+
+          <p class="mb-2">Write:</p>
+          <pre
+            class="p-4 rounded-lg font-mono text-sm overflow-x-auto mb-6"
+          ><code>Check the API:
+- Response format is correct
+- Errors return proper messages
+- Status codes match our documentation</code></pre>
+
+          <p class="mb-4 font-semibold">3. Use the code's words</p>
+
+          <p class="mb-4">Use the exact names from your code:</p>
+          <ul class="list-disc list-inside space-y-1 mb-6 ml-4">
+            <li>Function names: <code class="px-1">calculateDiscount()</code>, not "the discount function"</li>
+            <li>File names: <code class="px-1">src/auth/login.js</code>, not "the login file"</li>
+            <li>Variable names: <code class="px-1">userId</code>, not "the user ID variable"</li>
+          </ul>
+
+          <p class="mb-4 font-semibold">4. Show, don't tell</p>
+
+          <p class="mb-4">Instead of describing, show examples:</p>
+
+          <table class="w-full mb-8 border-collapse border">
+            <thead>
+              <tr class="">
+                <th class="border px-4 py-2 text-left">Describing</th>
+                <th class="border px-4 py-2 text-left">Showing</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border px-4 py-2">"The input format is wrong"</td>
+                <td class="border px-4 py-2">
+                  "Input: <code class="px-1">{userId: 1}</code>. Should be:
+                  <code class="px-1">{id: 1}</code>"
+                </td>
+              </tr>
+              <tr>
+                <td class="border px-4 py-2">"It returns an error"</td>
+                <td class="border px-4 py-2">
+                  "Error:
+                  <code class="px-1"
+                    >TypeError: Cannot read property 'name' of undefined</code
+                  >"
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h3 class="text-2xl font-semibold mb-4">Template for Non-Native Speakers</h3>
+
+          <p class="mb-4">Use this template. Fill in the blanks.</p>
+
+          <pre
+            class="p-4 rounded-lg font-mono text-sm overflow-x-auto mb-6"
+          ><code>WHAT I WANT:
+[one sentence about your goal]
+
+THE PROBLEM:
+[what is wrong now]
+
+THE CODE:
+[file name and line numbers]
+
+EXPECTED:
+[what should happen]
+
+ACTUAL:
+[what happens now]
+
+EXAMPLE:
+[show input and output if possible]</code></pre>
+
+          <p class="mb-2"><strong>Example:</strong></p>
+          <pre
+            class="p-4 rounded-lg font-mono text-sm overflow-x-auto mb-8"
+          ><code>WHAT I WANT:
+Fix the email validation
+
+THE PROBLEM:
+Login rejects valid email addresses
+
+THE CODE:
+src/auth/validate.js line 23
+
+EXPECTED:
+Accept: user+tag@gmail.com
+
+ACTUAL:
+Error: "Invalid email format"
+
+EXAMPLE:
+Input: "user+tag@gmail.com"
+Output: "Invalid email format"
+Should be: validation passes</code></pre>
+
+          <h3 class="text-2xl font-semibold mb-4">Your Native Language</h3>
+
+          <p class="mb-4">AI can understand many languages.</p>
+
+          <p class="mb-4">If you think better in your native language:</p>
+          <ol class="list-decimal list-inside space-y-1 mb-4 ml-4">
+            <li>Write your thoughts in your language</li>
+            <li>Then translate to simple English</li>
+            <li>Or ask the AI to help translate</li>
+          </ol>
+
+          <p>But note: English usually gives better results for code tasks.</p>
+        </section>
+
+        <!-- Section 7: Quick Reference Card -->
+        <section id="reference" class="mb-16 scroll-mt-8">
+          <h2 class="text-3xl font-bold mb-6 pb-2 border-b">Quick Reference Card</h2>
+
+          <h3 class="text-2xl font-semibold mb-4">Before Every Prompt: STOP</h3>
+
+          <table class="w-full mb-8 border-collapse border">
+            <thead>
+              <tr class="">
+                <th class="border px-4 py-2 text-left">Letter</th>
+                <th class="border px-4 py-2 text-left">Question</th>
+                <th class="border px-4 py-2 text-left">Example</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border px-4 py-2 font-bold">S</td>
+                <td class="border px-4 py-2">What is my goal?</td>
+                <td class="border px-4 py-2">"Accept + in email addresses"</td>
+              </tr>
+              <tr>
+                <td class="border px-4 py-2 font-bold">T</td>
+                <td class="border px-4 py-2">What context does AI need?</td>
+                <td class="border px-4 py-2">
+                  "File: src/auth.js, line 23, regex issue"
+                </td>
+              </tr>
+              <tr>
+                <td class="border px-4 py-2 font-bold">O</td>
+                <td class="border px-4 py-2">What are the constraints?</td>
+                <td class="border px-4 py-2">"Don't change other validation"</td>
+              </tr>
+              <tr>
+                <td class="border px-4 py-2 font-bold">P</td>
+                <td class="border px-4 py-2">How will I verify?</td>
+                <td class="border px-4 py-2">"Run auth tests + manual test"</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h3 class="text-2xl font-semibold mb-4">Prompt Template</h3>
+
+          <pre
+            class="p-4 rounded-lg font-mono text-sm overflow-x-auto mb-8"
+          ><code>GOAL:
+[what you want in one sentence]
+
+CONTEXT:
+[files, line numbers, current behavior]
+
+PROBLEM:
+[what is wrong, error messages]
+
+CONSTRAINTS:
+[rules to follow, patterns to use]
+
+VERIFY:
+[how you will test the result]</code></pre>
+
+          <h3 class="text-2xl font-semibold mb-4">Verification Checklist</h3>
+
+          <p class="mb-4">After AI gives you code:</p>
+
+          <ul class="space-y-2 mb-8 ml-4">
+            <li>[ ] Code compiles/runs</li>
+            <li>[ ] Tests pass</li>
+            <li>[ ] I understand every line</li>
+            <li>[ ] Matches our patterns</li>
+            <li>[ ] I can explain it</li>
+          </ul>
+
+          <h3 class="text-2xl font-semibold mb-4">Red Flags (Stop and Think)</h3>
+
+          <ul class="list-disc list-inside space-y-1 mb-8 ml-4">
+            <li>Asked the same question 3+ times</li>
+            <li>Copy-pasting without reading</li>
+            <li>Can't explain what the code does</li>
+            <li>Fix creates new problems</li>
+            <li>Solution is too complex</li>
+          </ul>
+
+          <h3 class="text-2xl font-semibold mb-4">Quick Comparison</h3>
+
+          <table class="w-full mb-8 border-collapse border">
+            <thead>
+              <tr class="">
+                <th class="border px-4 py-2 text-left"><span class="text-green-400">Do This</span></th>
+                <th class="border px-4 py-2 text-left"><span class="text-red-400">Not This</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border px-4 py-2">
+                  "Fix email validation in src/auth.js line 23 to accept + symbol"
+                </td>
+                <td class="border px-4 py-2">"Fix the bug"</td>
+              </tr>
+              <tr>
+                <td class="border px-4 py-2">
+                  "Write test for calculateDiscount() with amounts: $5, $50, $150"
+                </td>
+                <td class="border px-4 py-2">"Write a test"</td>
+              </tr>
+              <tr>
+                <td class="border px-4 py-2">Spend 15 min on a good prompt</td>
+                <td class="border px-4 py-2">Spend 5 min on a vague prompt</td>
+              </tr>
+              <tr>
+                <td class="border px-4 py-2">Verify every result</td>
+                <td class="border px-4 py-2">Trust AI output blindly</td>
+              </tr>
+              <tr>
+                <td class="border px-4 py-2">Understand before committing</td>
+                <td class="border px-4 py-2">Copy-paste and hope</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h3 class="text-2xl font-semibold mb-4">Remember</h3>
+
+          <p class="mb-2 text-xl text-accent-blue font-bold">AI is your partner, not your boss.</p>
+          <p>You give context.</p>
+          <p>AI gives suggestions.</p>
+          <p>You verify and decide.</p>
+          <p class="font-semibold">You own the result.</p>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
