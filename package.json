@@ -1,0 +1,21 @@
+{
+  "name": "agentic-coding",
+  "version": "0.1.0",
+  "description": "",
+  "type": "module",
+  "keywords": [],
+  "author": "Gil Barbara <gilbarbara@gmail.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.17",
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.17",
+    "vite": "^7.2.6"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  }
+}
